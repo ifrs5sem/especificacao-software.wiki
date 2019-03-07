@@ -3,7 +3,8 @@
 ### Histórico da Revisão
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-|1.0||
+04/03/19|1.0|Definicao inicial de problema|NikolasDaroit
+07/03/19|1.1|Redefinicao do problema|NikolasDaroit
   
 ## 1. Objetivo  
 _O propósito deste documento é coletar, analisar e definir as necessidades de alto-nível e características do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
@@ -14,11 +15,11 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 <sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
 
 
-O problema de|**DESCREVER O PROBLEMA** 
+O problema de|**atraso processual e perda de prazos** 
 -------------|-------------------------------------
-afeta|**OS INTERESSADOS AFETADOS PELO PROBLEMA**  
-cujo impacto é|**QUAL É O IMPACTO DO PROBLEMA?** 
-uma boa solução seria|**LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**
+afeta|**o advogado e seu(s) cliente(s)**  
+cujo impacto é|**a perda da entrega, que pode acarretar na perda da causa** 
+uma boa solução seria|**Ter uma maneira menos custosa de preencher a extensa documentação necessária, alertando sobre prazos próximos do vencimento e dos documentos que se fazem necessário neste prazo**
 
 
 ## 3. Definição das Partes Interessadas  
@@ -28,27 +29,28 @@ uma boa solução seria|**LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**
 
 Nome|Descrição|Responsabilidades
 -----|------|---------
-_Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
+_Advogado_ |_Encarregado pelo preenchimento da documentação necessária_|_Utiliza os formulários para o preenchimento da documentação_
+_Administrador_ |_Encarregado pelo gerenciamento de advogados e casos_|_Manutenção dos advogados registrados. Organiza e delega os casos._ 
 
 ### Time de Desenvolvimento
 
 Nome|Descrição|Responsabilidades
 -----|------|---------
-_Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
+_Níkolas Daroit_ |_Desenvolvedor de software_|_Participa do time de desenvolvimento, desenvolvendo as necessidades especificadas no product backlog._ 
 
 
 
 ## 4. Descrição do Produto  
 <sub> _Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:_ </sub>
 
-Para| **CONSUMIDOR FINAL**  
+Para| **Escritório de advocacia**  
 ----|------  
-Que | **DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE**   
-O   | **NOME DO PRODUTO**   
-É um| **CATEGORIA DO PRODUTO**   
-Que | **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?**   
-Ao contrário| **CONCORRENTES NO MERCADO**   
-Nosso produto| **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**   
+Que | **deseja agilizar a entrega da documentação**   
+O   | **Advogando**   
+É um| **sistema de gerenciamento de documentos e prazos**   
+Que | **automatiza o processo de preenchimento da documentação**   
+Ao contrário| **PROMAD que oferece um controle da carteira de processos**   
+Nosso produto| **Oferece ao advogado criar modelos de processos reutilizáveis, sem a necessidade de reescrita, apenas alterando o cliente do processo. Evitando assim o desperdócio de tempo em tarefas manuais, possibilitando a agilizar o processo**   
 
 
 ## 5. Necessidades e Funcionalidades do Produto  
